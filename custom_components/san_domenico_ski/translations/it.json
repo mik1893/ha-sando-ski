@@ -1,0 +1,80 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "San Domenico Ski",
+        "description": "Aggiunge lo stato in tempo reale di impianti, piste e meteo da san-domenico.com. Il sito viene verificato una volta per controllare che sia raggiungibile.",
+        "data": {
+          "scan_interval": "Intervallo di aggiornamento (minuti)"
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "San Domenico Ski è già configurato."
+    },
+    "error": {
+      "cannot_connect": "Impossibile raggiungere san-domenico.com.",
+      "invalid_response": "Il sito di San Domenico ha risposto, ma le tabelle di impianti/piste non sono state riconosciute.",
+      "unknown": "Errore imprevisto."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Opzioni San Domenico Ski",
+        "data": {
+          "scan_interval": "Intervallo di aggiornamento (minuti)"
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "lifts_open": {
+        "name": "Impianti aperti"
+      },
+      "lifts_total": {
+        "name": "Impianti totali"
+      },
+      "lifts_open_percentage": {
+        "name": "Percentuale impianti aperti"
+      },
+      "slopes_open": {
+        "name": "Piste aperte"
+      },
+      "slopes_total": {
+        "name": "Piste totali"
+      },
+      "slopes_open_percentage": {
+        "name": "Percentuale piste aperte"
+      },
+      "temperature": {
+        "name": "Temperatura"
+      },
+      "wind_speed": {
+        "name": "Velocità del vento"
+      },
+      "precipitation": {
+        "name": "Precipitazioni"
+      },
+      "weather_condition": {
+        "name": "Condizioni meteo"
+      },
+      "snow_depth_san_domenico": {
+        "name": "Altezza neve San Domenico"
+      },
+      "snow_depth_ciamporino": {
+        "name": "Altezza neve Ciamporino"
+      },
+      "snow_depth_dosso": {
+        "name": "Altezza neve Dosso"
+      },
+      "forecast": {
+        "name": "Previsioni"
+      },
+      "last_update": {
+        "name": "Ultimo aggiornamento"
+      }
+    }
+  }
+}

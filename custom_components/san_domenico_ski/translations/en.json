@@ -1,0 +1,80 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "San Domenico Ski",
+        "description": "Adds live lift, slope and weather status from san-domenico.com. The website is checked once to make sure it can be reached.",
+        "data": {
+          "scan_interval": "Update interval (minutes)"
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "San Domenico Ski is already configured."
+    },
+    "error": {
+      "cannot_connect": "Could not reach san-domenico.com.",
+      "invalid_response": "The San Domenico website responded, but its lift/slope tables were not recognised.",
+      "unknown": "Unexpected error."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "San Domenico Ski options",
+        "data": {
+          "scan_interval": "Update interval (minutes)"
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "lifts_open": {
+        "name": "Lifts open"
+      },
+      "lifts_total": {
+        "name": "Lifts total"
+      },
+      "lifts_open_percentage": {
+        "name": "Lifts open percentage"
+      },
+      "slopes_open": {
+        "name": "Slopes open"
+      },
+      "slopes_total": {
+        "name": "Slopes total"
+      },
+      "slopes_open_percentage": {
+        "name": "Slopes open percentage"
+      },
+      "temperature": {
+        "name": "Temperature"
+      },
+      "wind_speed": {
+        "name": "Wind speed"
+      },
+      "precipitation": {
+        "name": "Precipitation"
+      },
+      "weather_condition": {
+        "name": "Weather condition"
+      },
+      "snow_depth_san_domenico": {
+        "name": "Snow depth San Domenico"
+      },
+      "snow_depth_ciamporino": {
+        "name": "Snow depth Ciamporino"
+      },
+      "snow_depth_dosso": {
+        "name": "Snow depth Dosso"
+      },
+      "forecast": {
+        "name": "Forecast"
+      },
+      "last_update": {
+        "name": "Last update"
+      }
+    }
+  }
+}

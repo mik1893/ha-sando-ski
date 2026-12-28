@@ -1,0 +1,15 @@
+{
+  "domain": "san_domenico_ski",
+  "name": "San Domenico Ski",
+  "codeowners": ["@mik1893"],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/mik1893/ha-sando-ski",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/mik1893/ha-sando-ski/issues",
+  "requirements": [
+    "beautifulsoup4>=4.11.0"
+  ],
+  "version": "1.0.0"
+}
